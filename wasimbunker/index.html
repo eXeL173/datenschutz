@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – WasimBunker</title>
+<style>
+  :root { --grund: #fffaf3; --text: #2b2420; --leise: #6b5f57; --akzent: #4a4de6; }
+  @media (prefers-color-scheme: dark) { :root { --grund: #1c1a22; --text: #f3efe9; --leise: #b9b0a6; --akzent: #9fa1ff; } }
+  body { background: var(--grund); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+  h1 { font-size: 1.6rem; line-height: 1.25; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+  a { color: var(--akzent); }
+  code { font-size: .9em; word-break: break-all; }
+  .fuss { color: var(--leise); font-size: .9rem; margin-top: 3rem; }
+</style>
+</head>
+<body><main>
+<h1>Datenschutzerklärung für die App „WasimBunker“</h1>
+<p>Stand: 01.01.2027, App-Version 0.3.1 (Testfassung)</p>
+<h2>1. Verantwortlicher</h2>
+<p>Alexander Einsle<br />
+Zeppelinstr. 24<br />
+86807 Buchloe<br />
+E-Mail: a.einsle@gmail.com</p>
+<h2>2. Kurzfassung</h2>
+<p>„WasimBunker“ erkennt und zählt Vorräte aus einem kurzen Film. Zum Benennen sendet die App <strong>je Auswertung bis zu 6 Bilder aus Ihrem Film an Google Gemini</strong>. Der Film selbst, das 3D-Modell und Ihre Listen bleiben auf dem Gerät. Wir als Anbieter erhalten keine dieser Daten. Es gibt kein Konto bei uns, keinen eigenen Server, keine Werbung und keine eigenen Analyse- oder Tracking-Werkzeuge.</p>
+<p><strong>Bitte filmen Sie keine Personen, Briefe, Ausweise oder Medikamente.</strong></p>
+<h2>3. Was die App auf dem Gerät verarbeitet</h2>
+<ul>
+<li><strong>Kamera:</strong> Nur in der Filmansicht, die Sie selbst öffnen. Gespeichert werden Einzelbilder, Tiefenbilder und die Bewegung der Kamera im Raum, dazu Zeitpunkt und Gerätemodell. Ton und Standort nimmt die App nicht auf.</li>
+<li><strong>3D-Modell und Ergebnis:</strong> Das Gerät berechnet ein 3D-Modell des gefilmten Orts und speichert, welche Stücke wo gefunden wurden. Auch die Antwort von Gemini wird gespeichert.</li>
+<li><strong>Listen:</strong> Ort, Name, Anzahl und Brett, beim Bücherregal Titel und Autor.</li>
+<li><strong>Ihr Gemini-Schlüssel</strong> und die Zahl der bisher gesendeten Bilder. Der Schlüssel liegt im privaten Speicher der App, aber nicht zusätzlich verschlüsselt.</li>
+</ul>
+<h2>4. Bilder an Google Gemini</h2>
+<p>Die Auswertung startet, wenn Sie einen Film abschließen oder eine offene Aufnahme auswerten lassen. Dann gehen über eine verschlüsselte Verbindung an Google:</p>
+<ul>
+<li>bis zu 6 Bilder aus dem Film, und zwar ganz, also mit allem, was darauf zu sehen ist,</li>
+<li>eine feste Anweisung, was erkannt werden soll,</li>
+<li>Ihr eigener Gemini-Schlüssel, über den Google die Anfrage Ihrem Google-Konto zuordnet,</li>
+<li>technisch bedingt Ihre IP-Adresse.</li>
+</ul>
+<p>Ging eine Antwort verloren und wählen Sie „Erneut an Gemini senden“, werden die Bilder noch einmal übertragen. Die Testfassung sendet insgesamt höchstens 40 Bilder.</p>
+<p>Die App verlangt bei jeder Anfrage, dass Google sie nicht als abrufbaren Verlauf speichert (<code>store: false</code>). Unabhängig davon kann Google Anfragen nach seinen Bedingungen für begrenzte Zeit protokollieren, um Missbrauch zu erkennen. Google kann die Daten auch außerhalb der EU verarbeiten. Den Schlüssel erhalten Sie von Google; für seine Nutzung gelten die <a href="https://ai.google.dev/gemini-api/terms?hl=de">Bedingungen der Gemini API</a> und die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>. Nach diesen Bedingungen müssen Sie mindestens 18 Jahre alt sein.</p>
+<p>Ohne Gemini-Schlüssel sendet die App keine Bilder. Sie kann dann auch nichts benennen und zählen.</p>
+<h2>5. Google Play-Dienste für AR</h2>
+<p>Zum Erfassen des Raums nutzt die App die <a href="https://play.google.com/store/apps/details?id=com.google.ar.core">Google Play-Dienste für AR</a> (ARCore). Sie werden von Google bereitgestellt und unterliegen der <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>. Die Cloud- und Standortfunktionen von ARCore nutzt die App nicht.</p>
+<h2>6. Zweck und Rechtsgrundlage</h2>
+<p>Die Daten dienen nur dazu, Ihre Vorräte zu erkennen, zu zählen und anzuzeigen (Art. 6 Abs. 1 lit. b DSGVO, Nutzung der App).</p>
+<h2>7. Export</h2>
+<p>Ihre Listen verlassen die App nur, wenn Sie „Alle Listen exportieren“ wählen. Dann entsteht eine CSV-Datei an dem Ort, den Sie aussuchen. Liegt er in einem Online-Speicher, gilt die Datenschutzerklärung dieses Dienstes.</p>
+<h2>8. Speicherdauer und Löschen</h2>
+<ul>
+<li><strong>Listeneintrag:</strong> Mit Minus bis auf null entfernen Sie ihn aus der Liste. Der zugehörige Film bleibt gespeichert.</li>
+<li><strong>Filme und 3D-Modelle:</strong> Eine bereits ausgewertete Aufnahme wird gelöscht, sobald ein neuer Film desselben Orts ausgewertet ist und dabei etwas gezählt wurde. Nicht ausgewertete Aufnahmen können länger liegen bleiben. Einen eigenen Löschknopf gibt es in der Testfassung noch nicht.</li>
+<li><strong>Schlüssel:</strong> „Schlüssel ändern“ entfernt ihn vom Gerät. Bei Google sperren Sie ihn in Ihrem Google-Konto.</li>
+<li><strong>Alles:</strong> Einstellungen › Apps › WasimBunker › Speicher › Daten löschen, oder die App deinstallieren. Exportierte Dateien bleiben bestehen.</li>
+</ul>
+<p>Die Cloud-Sicherung von Android ist für die App abgeschaltet. Beim direkten Umzug auf ein neues Gerät kann Android Listen und Filme übertragen; der Gemini-Schlüssel ist davon ausgenommen.</p>
+<h2>9. Ihre Rechte</h2>
+<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Da wir aus der App keine Daten erhalten, liegen Ihre Daten allein bei Ihnen und, soweit gesendet, bei Google. Fragen beantworten wir unter der oben genannten E-Mail-Adresse. Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Bayerischen Landesamt für Datenschutzaufsicht.</p>
+<h2>10. Änderungen</h2>
+<p>Ändert sich die App so, dass sich diese Erklärung ändern muss, passen wir sie hier an und nennen oben den neuen Stand.</p>
+<p class="fuss">Diese Seite enthält keine Cookies, keine Skripte und keine eingebundenen Inhalte Dritter.</p>
+</main></body>
+</html>
